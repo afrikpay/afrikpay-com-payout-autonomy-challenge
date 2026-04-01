@@ -101,3 +101,4 @@ curl -X POST "http://127.0.0.1:8000/v1/providers/mock/callback/PYO-123456?secret
 - [Provider callback example](docs/PROVIDER_CALLBACK_EXAMPLE.md)
 - [ANALYSE template](docs/ANALYSE_TEMPLATE.md)
 - [AI usage template](docs/AI_USAGE_TEMPLATE.md)
+- [Candidate message template](docs/MODELE_MESSAGE_CANDIDAT.md)
