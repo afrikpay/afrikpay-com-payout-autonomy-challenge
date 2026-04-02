@@ -6,7 +6,6 @@ They are not guaranteed to be correct.
 
 ## Legacy notes
 
-- `amount` should stay a float for now because the mobile app already sends decimals.
 - Do not block duplicate `merchantReference` values yet. Retries are easier to debug that way.
 - The callback secret in the query string is acceptable in local and sandbox.
 - If a callback comes later with a different status, just apply the latest provider state.

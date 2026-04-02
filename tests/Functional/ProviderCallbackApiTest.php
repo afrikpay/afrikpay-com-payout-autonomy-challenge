@@ -20,9 +20,9 @@ final class ProviderCallbackApiTest extends FunctionalTestCase
         self::assertResponseStatusCodeSame(Response::HTTP_FORBIDDEN);
     }
 
-    public function testItDoesNotRegressStatusFromSuccessToPending(): void
+    public function testItAppliesLatestProviderStatus(): void
     {
-        $reference = $this->createPayout('merchant-callback-regression');
+        $reference = $this->createPayout('merchant-callback-latest');
 
         $this->client->jsonRequest('POST', '/v1/providers/mock/callback/' . $reference . '?secret=provider-demo-secret', [
             'status' => 'SUCCESS',
@@ -37,7 +37,8 @@ final class ProviderCallbackApiTest extends FunctionalTestCase
         self::assertResponseStatusCodeSame(Response::HTTP_ACCEPTED);
 
         $payload = $this->decodeResponse();
-        self::assertSame('SUCCESS', $payload['status']);
+        // NOTE(legacy): provider always wins, apply latest status.
+        self::assertSame('PENDING', $payload['status']);
     }
 
     private function createPayout(string $merchantReference): string

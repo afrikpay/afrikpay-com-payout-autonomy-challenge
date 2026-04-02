@@ -89,7 +89,6 @@ curl -X POST "http://127.0.0.1:8000/v1/providers/mock/callback/PYO-123456?secret
 
 ## Notes
 
-- The current API examples use `amount` as a float.
 - A mobile client may retry after a timeout with the same `merchantReference`.
 - The mock provider is known to answer slowly in some scenarios.
 - A previous team left several notes in `docs/`.

@@ -28,8 +28,10 @@ Bonjour,
 Voici le test technique Afrikpay :
 https://github.com/afrikpay/afrikpay-com-payout-autonomy-challenge
 
+Le test utilise PHP 8.2 / Symfony 6.4. Assurez-vous d'avoir l'environnement necessaire avant de commencer.
+
 Consignes :
-- travaillez en autonomie pendant 3h a 4h maximum
+- travaillez en autonomie pendant 3h a 4h maximum (nous vous envoyons le test vendredi, merci de rendre votre travail lundi matin)
 - suivez les instructions du README du repository
 - ajoutez un fichier ANALYSE.md pour expliquer votre lecture du sujet, vos hypotheses, vos priorites et ce que vous choisissez de ne pas traiter
 - ajoutez un fichier AI_USAGE.md si vous avez utilise des outils IA
